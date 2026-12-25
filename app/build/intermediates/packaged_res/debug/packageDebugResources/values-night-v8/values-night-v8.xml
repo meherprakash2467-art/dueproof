@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="avatar_bg">#2B3A67</color>
+    <color name="chip_off">#2A2C35</color>
+    <color name="chip_off_text">#E4E1E9</color>
+    <color name="on_primary">#00175C</color>
+    <color name="pay">#FFB4AB</color>
+    <color name="primary">#B8C4FF</color>
+    <color name="receive">#5DD8C2</color>
+    <color name="today">#FFB871</color>
+</resources>

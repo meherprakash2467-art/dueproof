@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/fragment_vault.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/fragment_vault.xml"
+    },
+    {
+        "merged": "com.prakash.duevault.app-mergeDebugResources-34:/layout/fragment_settings.xml",
+        "source": "com.prakash.duevault.app-main-37:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/fragment_analytics.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/fragment_analytics.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/item_loan.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/item_loan.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/fragment_add_due.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/fragment_add_due.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/item_due.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/item_due.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/fragment_home.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/activity_main.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/view_search.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/view_search.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/item_setting.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/item_setting.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/fragment_add_loan.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/fragment_add_loan.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/item_month.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/item_month.xml"
+    },
+    {
+        "merged": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-mergeDebugResources-34:/layout/fragment_settings.xml",
+        "source": "/data/user/0/com.tom.rv2ide/files/home/.gradle/daemon/9.0.0/com.prakash.duevault.app-main-37:/layout/fragment_settings.xml"
+    }
+]
